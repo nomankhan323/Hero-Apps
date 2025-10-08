@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import appsData from "../data/appsData";
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
-import toast, { Toaster } from "react-hot-toast"
+import toast, { Toaster } from "react-hot-toast";
 
 const AppDetails = () => {
     const { id } = useParams();
@@ -10,7 +10,6 @@ const AppDetails = () => {
     const appId = parseInt(id, 10);
     const app = appsData.find((a) => a.id === appId);
     const [installed, setInstalled] = useState(false);
-
 
     useEffect(() => {
         const installedApps = JSON.parse(localStorage.getItem("installedApps") || "[]");
@@ -20,15 +19,14 @@ const AppDetails = () => {
     const handleInstall = () => {
         if (!app) return;
         const installedApps = JSON.parse(localStorage.getItem("installedApps") || "[]");
-        if (!installedApps.some((x) => x.id)) {
+        if (!installedApps.some((x) => x.id === app.id)) {
             installedApps.push(app);
             localStorage.setItem("installedApps", JSON.stringify(installedApps));
             setInstalled(true);
             toast.success(`${app.title} installed`);
-        }
-        else {
+        } else {
             setInstalled(true);
-            toast(`&{app.title} already installed`);
+            toast(`${app.title} already installed`);
         }
     };
 
@@ -54,7 +52,6 @@ const AppDetails = () => {
                     <h1 className="text-3xl font-bold">{app.title}</h1>
                     <p className="text-sm text-green-500 mb-4">{app.companyName}</p>
 
-
                     <div className="flex flex-wrap gap-4 mb-4">
                         <div className="px-3 py-2 bg-base-200 rounded">{app.size} MB</div>
                         <div className="px-3 py-2 bg-base-200 rounded">{app.reviews} reviews</div>
@@ -66,12 +63,11 @@ const AppDetails = () => {
                         <button
                             onClick={handleInstall}
                             disabled={installed}
-                            className={`btn ${installed ? "btn-disabled" : "btn-primary"} mr-3`}
+                            className={`px-5 py-2 rounded-lg text-white font-semibold ${installed ? "bg-gray-400" : "bg-gradient-to-r from-indigo-500 to-purple-600 hover:opacity-90"} mr-3`}
                         >
                             {installed ? "Installed" : "Install"}
                         </button>
-                        <button className="btn btn-outline"
-                            onClick={() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' })}>
+                        <button className="btn btn-outline" onClick={() => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" })}>
                             View Description
                         </button>
                     </div>

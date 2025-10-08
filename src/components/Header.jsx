@@ -1,5 +1,6 @@
 import React from "react";
 import { NavLink, Link } from "react-router-dom";
+import logo from "../assets/logo.png"
 
 const Header = () => {
     const navLinks = [
@@ -9,20 +10,20 @@ const Header = () => {
     ];
 
     return (
-        <header className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-md">
-            <div className="container mx-auto flex justify-between items-center p-4">
-                <Link to="/" className="flex items-center gap-2">
-                    <img src="../assets/logo.png" alt="logo" className="w-8 h-8" />
-                    <h1 className="font-bold text-lg">App Galaxy</h1>
+        <header className=" bg-white shadow-sm sticky top-0 z-50">
+            <div className="container mx-auto px-4 py-3 flex items-center justify-between">
+                <Link to="/" className="flex items-center gap-3">
+                    <img src={logo} alt="logo" className="w-8 h-8 object-contain" />
+                    <h1 className="font-bold text-lg text-gray-800">Hero<span className="text-indigo-600">-Apps</span></h1>
                 </Link>
 
-                <nav className="flex gap-6">
+                <nav className="flex items-center gap-6">
                     {navLinks.map((link) => (
                         <NavLink
                             key={link.path}
                             to={link.path}
                             className={({ isActive }) =>
-                                `hover:text-gray-200 ${isActive ? "border-b-2 border-white pb-1" : ""
+                                `text-sm font-medium ${isActive ? "text-indigo-600 border-b-2 border-indigo-600 pb-1" : "text-gray-700 hover:text-indigo-600"
                                 }`
                             }
                         >
@@ -35,10 +36,11 @@ const Header = () => {
                     href="https://github.com/yourusername"
                     target="_blank"
                     rel="noreferrer"
-                    className="bg-white text-purple-600 font-semibold px-3 py-1 rounded-lg hover:bg-gray-200"
+                    className="bg-gradient-to-r from-[#6B4EFF] to-[#9F4BFF] text-white px-10 py-2.5 rounded font-semibold shadow-lg hover:opacity-95 transition-all"
                 >
                     Contribute
                 </a>
+
             </div>
         </header >
     );

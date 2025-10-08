@@ -29,10 +29,8 @@ const AllApps = () => {
         return () => clearTimeout(t);
     }, [search, sortOrder]);
 
-
     return (
         <div className="container mx-auto px-4 py-8">
-
             <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
                 <div>
                     <h1 className="text-2xl font-bold">All Apps</h1>
@@ -40,9 +38,7 @@ const AllApps = () => {
                 </div>
 
                 <div className="flex items-center gap-3 w-full md:w-auto">
-                    <p className="text-sm text-gray-600 hidden md:block">
-                        Total: {filteredApps.length}
-                    </p>
+                    <p className="text-sm text-gray-600 hidden md:block">Total: {filteredApps.length}</p>
 
                     <input
                         type="text"
@@ -62,11 +58,10 @@ const AllApps = () => {
                         <option value="low-high">Download: Low → High</option>
                     </select>
                 </div>
-            </div >
-
+            </div>
 
             {loading ? (
-                <div className="flex justify-center py-12" >
+                <div className="flex justify-center py-12">
                     <span className="loading loading-spinner loading-lg text-primary"></span>
                 </div>
             ) : filteredApps.length === 0 ? (
@@ -83,11 +78,7 @@ const AllApps = () => {
                             onClick={() => navigate(`/app/${app.id}`)}
                         >
                             <div className="flex items-center gap-4">
-                                <img
-                                    src={app.image}
-                                    alt={app.title}
-                                    className="w-16 h-16 object-cover rounded-lg"
-                                />
+                                <img src={app.image} alt={app.title} className="w-16 h-16 object-cover rounded-lg" />
                                 <div className="flex-1">
                                     <h3 className="font-semibold text-lg">{app.title}</h3>
                                     <p className="text-sm text-gray-500">{app.companyName}</p>
@@ -95,9 +86,7 @@ const AllApps = () => {
                             </div>
 
                             <div className="mt-4 flex items-center justify-between text-sm">
-                                <p className="text-gray-600">
-                                    {app.downloads.toLocaleString()} downloads
-                                </p>
+                                <p className="text-gray-600">{app.downloads.toLocaleString()} downloads</p>
                                 <p className="text-primary font-semibold">{app.ratingAvg} ★</p>
                             </div>
                         </div>
@@ -106,7 +95,6 @@ const AllApps = () => {
             )}
         </div>
     );
-
 };
 
 export default AllApps;

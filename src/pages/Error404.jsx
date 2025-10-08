@@ -7,7 +7,7 @@ const Error404 = () => {
             <h1 className="text-6xl font-extrabold text-primary mb-4">404</h1>
             <p className="text-xl mb-4">Oops! Page not found.</p>
             <p className="text-gray-500 mb-6">The page you're looking for doesn't exist or has been moved.</p>
-            <link to="/" className="btn btn-primary">Go Home</link>
+            <Link to="/" className="btn btn-primary">Go Home</Link>
         </div>
     );
 };

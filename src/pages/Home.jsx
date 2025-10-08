@@ -7,26 +7,27 @@ const Home = () => {
     const topApps = appsData.slice(0, 8);
 
     return (
-        <div>
-            <section className="text-center bg-gradient-to-r from-purple-500 to-indigo-500 text-white py-20 relative">
-                <div className="max-w-3xl mx-auto">
-                    <h1 className="text-3xl md:text-5xl font-bold mb-3">
-                        Discover the Best Apps Around You
+        <div className="bg-gray-50 pt-6">
+            <section className=" relative text-center py-20 px-6 overflow-hidden">
+                <div className="max-w-5xl mx-auto text-center relative z-10">
+                    <h1 className="text-3xl md:text-5xl font-bold mb-4 drop-shadow-lg">
+                        We Build <br />
+                        <span className="text-purple-700">Productive</span> Apps
                     </h1>
-                    <p className="mb-6 text-sm md:text-base">
-                        Explore, download, and install amazing apps in one place.
+                    <p className="mr-8 text-lg opacity-90">
+                        At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. Our goal is to turn your ideas into digital experiences that truly make an impact.
                     </p>
 
                     <div className="flex justify-center gap-4 flex-wrap">
                         <a
                             href="#"
-                            className="bg-white text-purple-600 font-semibold px-4 py-2 rounded-lg hover:bg-gray-200"
+                            className="bg-white font-semibold px-6 py-3 rounded-xl shadow-lg transition"
                         >
                             App Store
                         </a>
                         <a
                             href="#"
-                            className="bg-transparent border border-white px-4 py-2 rounded-lg hover:bg-white hover:text-purple-600"
+                            className="bg-transparent border border-white px-6 py-3 rounded-xl font-semibold shadow-lg transition"
                         >
                             Play Store
                         </a>
@@ -34,61 +35,50 @@ const Home = () => {
 
                     <img src={heroImg}
                         alt="mobile"
-                        className="mx-auto mt-12 w-60 md:w-72"
+                        className="mx-auto mt-12 w-60 md:w-72 drop-shadow-2xl"
                     />
                 </div>
+                <div className="absolute inset-0 bg-black/10 backdrop-blur-sm"></div>
+            </section>
+
+            <section className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-10">
+                <div className="max-w-5xl mx-auto px-4 text-center">
+                    <h3 className="text-2xl font-bold mb-4">Trusted By Millions, Built For You</h3>
+                    <div className="flex flex-col md:flex-row items-center justify-center gap-8 text-lg">
+                        <div>
+                            <p className="text-3xl font-bold">29.6M</p>
+                            <p className="text-sm">Downloads</p>
+                        </div>
+                        <div>
+                            <p className="text-3xl font-bold">906K</p>
+                            <p className="text-sm">Users</p>
+                        </div>
+                        <div>
+                            <p className="text-3xl font-bold">132+</p>
+                            <p className="text-sm">Apps</p>
+                        </div>
+                    </div>
+                </div>
             </section>
 
 
-            <section className="grid md:grid-cols-3 gap-6 mt-10 px-6 text-center">
-                <div className="bg-purple-100 p-6 rounded-xl shadow">
-                    <h2 className="text-2xl font-bold text-purple-600">100K+</h2>
-                    <p>Downloads</p>
-                </div>
-
-                <div className="bg-indigo-100 p-6 rounded-xl">
-                    <h2 className="text-2xl font-bold text-indigo-600">4.5★</h2>
-                    <p>Average Rating</p>
-                </div>
-
-                <div className="bg-green-100 p-6 rounded-xl shadow">
-                    <h2 className="text-2xl font-bold text-green-600">50+</h2>
-                    <p>Apps Available</p>
-                </div>
-            </section>
-
-            <section className="mt-14 px-6">
+            <section className="mt-14 px-6 max-w-6xl mx-auto">
                 <div className="flex justify-between items-center mb-6">
-                    <h2 className="text-2xl font-bold text-gray-800">Trending Apps</h2>
-                    <Link
-                        to="/apps"
-                        className="text-indigo-600 hover:underline font-semibold"
-                    >
-                        Show All
-                    </Link>
+                    <h2 className="text-3xl font-bold text-gray-800">Trending Apps</h2>
+                    <Link to="/apps" className="text-indigo-600 hover:underline font-semibold">Show All</Link>
                 </div>
 
-                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
                     {topApps.map((app) => (
                         <Link
                             to={`/app/${app.id}`}
                             key={app.id}
-                            className="bg-white rounded-xl shadow-md hover:shadow-lg p-4"
+                            className="bg-white rounded-xl shadow-md hover:shadow-xl transition transform hover:-translate-y-1 p-5 text-center"
                         >
-                            <img
-                                src={app.image}
-                                alt={app.title}
-                                className="w-20 h-20 mx-auto object-cover"
-                            />
-                            <h3 className="text-lg font-bold text-center mt-3">
-                                {app.title}
-                            </h3>
-                            <p className="text-center text-sm text-gray-500">
-                                {app.downloads.toLocaleString()}+ downloads
-                            </p>
-                            <p className="text-center text-yellow-500 mt-1">
-                                ⭐ {app.ratingAvg}
-                            </p>
+                            <img src={app.image} alt={app.title} className="w-24 h-24 mx-auto object-contain mb-4" />
+                            <h3 className="text-lg font-semibold">{app.title}</h3>
+                            <p className="text-sm text-gray-500">{app.downloads.toLocaleString()}+ downloads</p>
+                            <p className="text-yellow-500 mt-1">⭐ {app.ratingAvg}</p>
                         </Link>
                     ))}
                 </div>

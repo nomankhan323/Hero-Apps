@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import appsData from "../data/appsData";
+import heroImg from "../assets/hero.png";
 
 const Home = () => {
     const topApps = appsData.slice(0, 8);
@@ -8,14 +9,15 @@ const Home = () => {
     return (
         <div>
             <section className="text-center bg-gradient-to-r from-purple-500 to-indigo-500 text-white py-20 relative">
-                <div className="container mx-auto">
-                    <h1 className="text-4xl font-bold mb-3">
+                <div className="max-w-3xl mx-auto">
+                    <h1 className="text-3xl md:text-5xl font-bold mb-3">
                         Discover the Best Apps Around You
                     </h1>
-                    <p className="mb-6">
+                    <p className="mb-6 text-sm md:text-base">
                         Explore, download, and install amazing apps in one place.
                     </p>
-                    <div className="flex justify-center gap-4">
+
+                    <div className="flex justify-center gap-4 flex-wrap">
                         <a
                             href="#"
                             className="bg-white text-purple-600 font-semibold px-4 py-2 rounded-lg hover:bg-gray-200"
@@ -29,22 +31,29 @@ const Home = () => {
                             Play Store
                         </a>
                     </div>
-                    <img src="../assets/hero.png"
+
+                    <img src={heroImg}
                         alt="mobile"
-                        className="mx-auto mt-12 w-60"
+                        className="mx-auto mt-12 w-60 md:w-72"
                     />
                 </div>
             </section>
 
 
             <section className="grid md:grid-cols-3 gap-6 mt-10 px-6 text-center">
-                <div className="bg-purple-100 p-6 rounded-xl">
+                <div className="bg-purple-100 p-6 rounded-xl shadow">
                     <h2 className="text-2xl font-bold text-purple-600">100K+</h2>
                     <p>Downloads</p>
                 </div>
+
                 <div className="bg-indigo-100 p-6 rounded-xl">
-                    <h2 className="text-2xl font-bold text-pink-600">4.5★</h2>
+                    <h2 className="text-2xl font-bold text-indigo-600">4.5★</h2>
                     <p>Average Rating</p>
+                </div>
+
+                <div className="bg-green-100 p-6 rounded-xl shadow">
+                    <h2 className="text-2xl font-bold text-green-600">50+</h2>
+                    <p>Apps Available</p>
                 </div>
             </section>
 
@@ -69,7 +78,7 @@ const Home = () => {
                             <img
                                 src={app.image}
                                 alt={app.title}
-                                className="w-20 h-20 mx-auto"
+                                className="w-20 h-20 mx-auto object-cover"
                             />
                             <h3 className="text-lg font-bold text-center mt-3">
                                 {app.title}

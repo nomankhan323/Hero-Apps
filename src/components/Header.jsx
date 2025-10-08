@@ -36,7 +36,7 @@ const Header = () => {
                     href="https://github.com/yourusername"
                     target="_blank"
                     rel="noreferrer"
-                    className="bg-gradient-to-r from-[#6B4EFF] to-[#9F4BFF] text-white px-10 py-2.5 rounded font-semibold shadow-lg hover:opacity-95 transition-all"
+                    className="bg-gradient-to-r from-[#6B4EFF] to-[#9F4BFF] text-white px-4 py-1 rounded font-semibold shadow-lg hover:opacity-95 transition-all"
                 >
                     Contribute
                 </a>

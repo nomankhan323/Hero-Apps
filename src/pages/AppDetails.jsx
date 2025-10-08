@@ -43,7 +43,7 @@ const AppDetails = () => {
     return (
         <div className="container mx-auto px-4 py-8">
             <Toaster />
-            <div className="grid md:grid-cols-3 gap-8 items-start">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-start">
                 <div className="md:col-span-1">
                     <img src={app.image} alt={app.title} className="w-full rounded-xl shadow" />
                 </div>
@@ -52,7 +52,7 @@ const AppDetails = () => {
                     <h1 className="text-3xl font-bold">{app.title}</h1>
                     <p className="text-sm text-green-500 mb-4">{app.companyName}</p>
 
-                    <div className="flex flex-wrap gap-4 mb-4">
+                    <div className="flex flex-wrap gap-2 md:gap-4 mb-4">
                         <div className="px-3 py-2 bg-base-200 rounded">{app.size} MB</div>
                         <div className="px-3 py-2 bg-base-200 rounded">{app.reviews} reviews</div>
                         <div className="px-3 py-2 bg-base-200 rounded">{app.downloads.toLocaleString()} downloads</div>

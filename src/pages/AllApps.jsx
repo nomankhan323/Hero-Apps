@@ -70,22 +70,22 @@ const AllApps = () => {
                     <p>Try different keywords or clear the search.</p>
                 </div>
             ) : (
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
                     {filteredApps.map((app) => (
                         <div
                             key={app.id}
-                            className="bg-white rounded-xl shadow-md p-4 hover:shadow-xl transition cursor-pointer"
+                            className="bg-white rounded-xl shadow-md p-3 md:p-4 hover:shadow-xl transition cursor-pointer"
                             onClick={() => navigate(`/app/${app.id}`)}
                         >
-                            <div className="flex items-center gap-4">
-                                <img src={app.image} alt={app.title} className="w-16 h-16 object-cover rounded-lg" />
+                            <div className="flex items-center gap-3 md:gap-4">
+                                <img src={app.image} alt={app.title} className="w-14 md:w-16 h-14 md:h-16 object-cover rounded-lg" />
                                 <div className="flex-1">
-                                    <h3 className="font-semibold text-lg">{app.title}</h3>
-                                    <p className="text-sm text-gray-500">{app.companyName}</p>
+                                    <h3 className="text-sm md:text-lg font-semibold">{app.title}</h3>
+                                    <p className="text-xs md:text-sm text-gray-500">{app.companyName}</p>
                                 </div>
                             </div>
 
-                            <div className="mt-4 flex items-center justify-between text-sm">
+                            <div className="mt-3 md:mt-4 flex items-center justify-between text-sm md:text-base">
                                 <p className="text-gray-600">{app.downloads.toLocaleString()} downloads</p>
                                 <p className="text-primary font-semibold">{app.ratingAvg} ★</p>
                             </div>

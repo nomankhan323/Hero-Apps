@@ -1,16 +1,38 @@
-# React + Vite
+# Hero Apps Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+**Hero Apps Store** is a modern, responsive web application that allows users to explore, search, and install various apps. The platform includes a Home page, All Apps listing page, detailed App Information pages with interactive charts, and a personalized My Installation page. Users can install apps, manage their installations, and sort apps based on downloads. All installations are stored in the browser's localStorage to provide a seamless user experience.
 
-Currently, two official plugins are available:
+Key Features:
+- Responsive design for desktop and mobile devices
+- Home page with banner, state cards, and top apps
+- All Apps page with live search and filtering
+- App Details page with rating charts using Recharts
+- Custom Error Page for invalid routes
+- My Installation page with install/uninstall functionality
+- Sorting apps by downloads
+- Persistent installations using LocalStorage
+- Loading animations for page navigation and search
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies Used
+- **Frontend:** React.js, JSX, CSS
+- **Routing:** React Router
+- **State Management:** React useState & useEffect
+- **Data Visualization:** Recharts
+- **Storage:** LocalStorage for installed apps
+- **Deployment:** Vercel / Netlify / Cloudflare Pages
+- **Icons & UI:** Figma-based design, custom components
 
-## React Compiler
+## Folder Structure
+src/
+├─ components/ # Footer.jsx, Header.jsx, Hero.jsx, Trusted.jsx
+├─ data/ # appsData.js
+├─ pages/ # AllApps.jsx, AppDetails.jsx, Error.jsx, Home.jsx, Installation.jsx,
+├─Routes/ # Routes.jsx
+├─ App.jsx
+├─ index.jsx
+├─ main.jsx
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##Deployment##
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-The project can be deployed on Netlify.

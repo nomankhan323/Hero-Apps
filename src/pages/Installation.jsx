@@ -7,7 +7,6 @@ const Installation = () => {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        setLoading(true);
         const saved = JSON.parse(localStorage.getItem("installedApps") || "[]");
         setTimeout(() => {
             setApps(saved);
@@ -20,7 +19,6 @@ const Installation = () => {
         if (sortOrder === "high-low") copy.sort((a, b) => b.downloads - a.downloads);
         else if (sortOrder === "low-high") copy.sort((a, b) => a.downloads - b.downloads);
         setApps(copy);
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [sortOrder]);
 
     const handleUninstall = (id) => {
@@ -37,10 +35,14 @@ const Installation = () => {
                 <h1 className="text-2xl font-bold">My Installation</h1>
                 <div className="flex items-center gap-3">
                     <label className="text-sm text-gray-600">Sort</label>
-                    <select className="select select-bordered" value={sortOrder} onChange={(e) => setSortOrder(e.target.value)}>
+                    <select
+                        className="px-3 py-2 border border-gray-300 rounded-md text-sm bg-white focus:ring-2 focus:ring-primary focus:outline-none"
+                        value={sortOrder}
+                        onChange={(e) => setSortOrder(e.target.value)}
+                    >
                         <option value="default">Default</option>
-                        <option value="high-low">High → low (downloads)</option>
-                        <option value="low-high">low → High (downloads)</option>
+                        <option value="high-low">High → Low (downloads)</option>
+                        <option value="low-high">Low → High (downloads)</option>
                     </select>
                 </div>
             </div>
@@ -63,7 +65,12 @@ const Installation = () => {
                             <p className="text-sm text-gray-500 mb-3">{app.companyName}</p>
                             <div className="flex justify-between items-center">
                                 <p className="text-sm text-gray-600">{app.downloads.toLocaleString()} downloads</p>
-                                <button className="btn btn-sm btn-error" onClick={() => handleUninstall(app.id)}>Uninstall</button>
+                                <button
+                                    onClick={() => handleUninstall(app.id)}
+                                    className="px-3 py-1 bg-red-500 text-white text-sm rounded-md hover:bg-red-600 transition"
+                                >
+                                    Uninstall
+                                </button>
                             </div>
                         </div>
                     ))}

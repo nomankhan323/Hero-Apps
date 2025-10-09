@@ -10,14 +10,13 @@ const Home = () => {
 
     return (
         <div>
-
             <section className="relative text-center pt-20 px-6 overflow-hidden">
                 <div className="max-w-5xl mx-auto relative z-10">
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg text-gray-900">
                         We Build <br />
                         <span className="text-purple-700">Productive</span> Apps
                     </h1>
-                    <p className="mb-6 sm:mb-8 md:mb-10 text-base sm:text-lg md:text-xl opacity-90">
+                    <p className="mb-6 sm:mb-8 md:mb-10 text-base sm:text-lg md:text-xl opacity-90 text-gray-700">
                         At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
                     </p>
 
@@ -26,7 +25,7 @@ const Home = () => {
                             href="https://apps.apple.com/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 bg-white font-semibold px-4 md:px-6 py-2 md:py-3 rounded-xl shadow-lg transition hover:opacity-95"
+                            className="flex items-center gap-2 bg-primary text-white font-semibold px-4 md:px-6 py-2 md:py-3 rounded-xl shadow-md hover:bg-primary/90 transition"
                         >
                             <img src={appStoreIcon} alt="App Store" className="w-5 h-5 md:w-6 md:h-6" />
                             App Store
@@ -35,7 +34,7 @@ const Home = () => {
                             href="https://play.google.com/store"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 bg-transparent border border-white px-4 md:px-6 py-2 md:py-3 rounded-xl font-semibold shadow-lg transition hover:bg-white hover:text-gray-800"
+                            className="flex items-center gap-2 bg-accent text-white font-semibold px-4 md:px-6 py-2 md:py-3 rounded-xl shadow-md hover:bg-accent/90 transition"
                         >
                             <img src={playStoreIcon} alt="Play Store" className="w-5 h-5 md:w-6 md:h-6" />
                             Play Store
@@ -49,7 +48,7 @@ const Home = () => {
                     />
                 </div>
 
-                <div className="absolute inset-0 bg-black/10 backdrop-blur-sm"></div>
+                <div className="absolute inset-0 bg-gray-50"></div>
             </section>
 
             <section className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-16 sm:py-20 md:py-24 text-center">
@@ -78,7 +77,7 @@ const Home = () => {
                 <div className="max-w-6xl mx-auto">
                     <div className="flex justify-between items-center mb-6">
                         <h2 className="text-3xl sm:text-4xl font-bold text-gray-800">Trending Apps</h2>
-                        <Link to="/apps" className="text-indigo-600 hover:underline font-semibold">
+                        <Link to="/apps" className="text-primary hover:underline font-semibold">
                             Show All
                         </Link>
                     </div>
@@ -95,9 +94,9 @@ const Home = () => {
                                     alt={app.title}
                                     className="w-28 sm:w-32 md:w-36 h-28 sm:h-32 md:h-36 mx-auto object-contain mb-3"
                                 />
-
-                                <h3 className="text-base sm:text-lg md:text-xl font-semibold">{app.title}</h3>
-
+                                <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-800">
+                                    {app.title}
+                                </h3>
                                 <div className="flex justify-center items-center gap-3 mt-2 text-sm text-gray-500">
                                     <span>⬇️ {app.downloads.toLocaleString()}+</span>
                                     <span>⭐ {app.ratingAvg}</span>

@@ -45,29 +45,35 @@ const AppDetails = () => {
             <Toaster />
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-start">
                 <div className="md:col-span-1">
-                    <img src={app.image} alt={app.title} className="w-full rounded-xl shadow" />
+                    <img src={app.image} alt={app.title} className="w-full rounded-xl shadow-lg" />
                 </div>
 
                 <div className="md:col-span-2">
                     <h1 className="text-3xl font-bold">{app.title}</h1>
                     <p className="text-sm text-green-500 mb-4">{app.companyName}</p>
 
-                    <div className="flex flex-wrap gap-2 md:gap-4 mb-4">
-                        <div className="px-3 py-2 bg-base-200 rounded">{app.size} MB</div>
-                        <div className="px-3 py-2 bg-base-200 rounded">{app.reviews} reviews</div>
-                        <div className="px-3 py-2 bg-base-200 rounded">{app.downloads.toLocaleString()} downloads</div>
-                        <div className="px-3 py-2 bg-base-200 rounded">{app.ratingAvg} ★</div>
+                    <div className="flex flex-wrap gap-3 md:gap-4 mb-4">
+                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.size} MB</div>
+                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.reviews.toLocaleString()} reviews</div>
+                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.downloads.toLocaleString()} downloads</div>
+                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.ratingAvg} ★</div>
                     </div>
 
-                    <div className="mb-6">
+                    <div className="mb-6 flex flex-wrap gap-3">
                         <button
                             onClick={handleInstall}
                             disabled={installed}
-                            className={`px-5 py-2 rounded-lg text-white font-semibold ${installed ? "bg-gray-400" : "bg-gradient-to-r from-indigo-500 to-purple-600 hover:opacity-90"} mr-3`}
+                            className={`px-5 py-2 rounded-lg text-white font-semibold mr-3 ${installed
+                                ? "bg-gray-400 cursor-not-allowed"
+                                : "bg-gradient-to-r from-indigo-500 to-purple-600 hover:opacity-90"
+                                }`}
                         >
                             {installed ? "Installed" : "Install"}
                         </button>
-                        <button className="btn btn-outline" onClick={() => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" })}>
+                        <button
+                            className="px-5 py-2 rounded-lg border border-indigo-500 text-indigo-500 hover:bg-indigo-500 hover:text-white transition"
+                            onClick={() => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" })}
+                        >
                             View Description
                         </button>
                     </div>

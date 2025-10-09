@@ -55,10 +55,10 @@ const AppDetails = () => {
                     <p className="text-sm text-green-500 mb-4">{app.companyName}</p>
 
                     <div className="flex flex-wrap gap-3 md:gap-4 mb-4">
-                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.size} MB</div>
-                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.reviews.toLocaleString()} reviews</div>
-                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.downloads.toLocaleString()} downloads</div>
-                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.ratingAvg} ★</div>
+                        <div className="px-3 py-2 bg-gray-800 text-white rounded-lg shadow-sm">{app.size} MB</div>
+                        <div className="px-3 py-2 bg-gray-800 text-white rounded-lg shadow-sm">{app.reviews.toLocaleString()} reviews</div>
+                        <div className="px-3 py-2 bg-gray-800 text-white rounded-lg shadow-sm">{app.downloads.toLocaleString()} downloads</div>
+                        <div className="px-3 py-2 bg-gray-800 text-white rounded-lg shadow-sm">{app.ratingAvg} ★</div>
                     </div>
 
                     <div className="mb-6 flex flex-wrap gap-3">

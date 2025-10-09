@@ -9,7 +9,6 @@ const Home = () => {
     return (
         <div>
 
-            {/* Hero Section */}
             <section className="relative text-center pt-20 px-6 overflow-hidden">
                 <div className="relative z-10 flex flex-col items-center">
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
@@ -20,7 +19,6 @@ const Home = () => {
                         At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
                     </p>
 
-                    {/* Buttons */}
                     <div className="flex justify-center gap-4 flex-wrap mt-4">
                         <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-white font-semibold px-4 md:px-6 py-2 md:py-3 rounded-xl shadow-lg transition hover:opacity-95">
                             App Store
@@ -30,7 +28,6 @@ const Home = () => {
                         </a>
                     </div>
 
-                    {/* Hero Image */}
                     <div className="mt-10 w-full flex justify-center">
                         <img
                             src={heroImg}
@@ -40,12 +37,10 @@ const Home = () => {
                     </div>
                 </div>
 
-                {/* Overlay */}
                 <div className="absolute inset-0 bg-black/10 backdrop-blur-sm"></div>
             </section>
 
 
-            {/* Trusted Section */}
             <section className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-16 sm:py-20 md:py-24 text-center">
                 <div className="max-w-5xl mx-auto px-4">
                     <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-6">Trusted By Millions, Built For You</h3>
@@ -66,10 +61,8 @@ const Home = () => {
                 </div>
             </section>
 
-            {/* Trending Apps Section (Hero bg color-এর মতো) */}
             <section className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-16 px-6">
                 <div className="max-w-6xl mx-auto">
-                    {/* Section Title */}
                     <div className="flex justify-between items-center mb-6">
                         <h2 className="text-3xl sm:text-4xl font-bold">Trending Apps</h2>
                         <Link to="/apps" className="text-white hover:underline font-semibold">
@@ -77,7 +70,6 @@ const Home = () => {
                         </Link>
                     </div>
 
-                    {/* Apps Grid */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8">
                         {topApps.map((app) => (
                             <Link

@@ -11,7 +11,6 @@ const Home = () => {
     return (
         <div>
 
-            {/* Hero Section */}
             <section className="relative text-center pt-20 px-6 overflow-hidden">
                 <div className="max-w-5xl mx-auto relative z-10">
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 drop-shadow-lg">
@@ -22,7 +21,6 @@ const Home = () => {
                         At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
                     </p>
 
-                    {/* Buttons with icons */}
                     <div className="flex justify-center gap-4 flex-wrap mt-4">
                         <a
                             href="https://apps.apple.com/"
@@ -51,11 +49,9 @@ const Home = () => {
                     />
                 </div>
 
-                {/* Hero background overlay */}
                 <div className="absolute inset-0 bg-black/10 backdrop-blur-sm"></div>
             </section>
 
-            {/* Trusted Section */}
             <section className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-16 sm:py-20 md:py-24 text-center">
                 <div className="max-w-5xl mx-auto px-4">
                     <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
@@ -78,7 +74,6 @@ const Home = () => {
                 </div>
             </section>
 
-            {/* Trending Apps */}
             <section className="w-full bg-gray-100 py-14 px-4">
                 <div className="max-w-6xl mx-auto">
                     <div className="flex justify-between items-center mb-6">
@@ -95,17 +90,14 @@ const Home = () => {
                                 key={app.id}
                                 className="bg-white rounded-xl shadow-md hover:shadow-xl transition transform hover:-translate-y-1 px-1 md:px-2 p-2 text-center"
                             >
-                                {/* Image বড় */}
                                 <img
                                     src={app.image}
                                     alt={app.title}
                                     className="w-28 sm:w-32 md:w-36 h-28 sm:h-32 md:h-36 mx-auto object-contain mb-3"
                                 />
 
-                                {/* Title */}
                                 <h3 className="text-base sm:text-lg md:text-xl font-semibold">{app.title}</h3>
 
-                                {/* Downloads + Rating এক লাইনে */}
                                 <div className="flex justify-center items-center gap-3 mt-2 text-sm text-gray-500">
                                     <span>⬇️ {app.downloads.toLocaleString()}+</span>
                                     <span>⭐ {app.ratingAvg}</span>

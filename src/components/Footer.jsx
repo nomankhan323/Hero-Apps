@@ -1,6 +1,4 @@
 import React from "react";
-import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin } from "react-icons/fa";
-
 const Footer = () => {
     return (
         <footer className="bg-gradient-to-b from-gray-900 to-gray-800 text-gray-300 py-10 mt-10">
@@ -26,12 +24,12 @@ const Footer = () => {
 
                 <div>
                     <h3 className="text-lg font-semibold mb-3 text-white">Follow Us</h3>
-                    <div className="flex items-center gap-4 text-gray-400 text-xl">
-                        <a href="#" className="hover:text-blue-500 transition"><FaFacebook /></a>
-                        <a href="#" className="hover:text-sky-400 transition"><FaTwitter /></a>
-                        <a href="#" className="hover:text-pink-500 transition"><FaInstagram /></a>
-                        <a href="#" className="hover:text-blue-600 transition"><FaLinkedin /></a>
-                    </div>
+                    <ul className="space-y-2 text-sm">
+                        <li><a href="#" className="hover:text-blue-400 transition">Facebook</a></li>
+                        <li><a href="#" className="hover:text-sky-400 transition">Twitter</a></li>
+                        <li><a href="#" className="hover:text-pink-400 transition">Instagram</a></li>
+                        <li><a href="#" className="hover:text-blue-600 transition">LinkedIn</a></li>
+                    </ul>
                 </div>
             </div>
 

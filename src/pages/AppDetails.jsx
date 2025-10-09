@@ -35,7 +35,9 @@ const AppDetails = () => {
             <div className="container mx-auto px-4 py-20 text-center">
                 <h2 className="text-2xl font-bold mb-3">App not found</h2>
                 <p className="text-gray-600 mb-6">We couldn't find the app you're looking for.</p>
-                <button className="btn btn-primary" onClick={() => navigate("/apps")}>Back to all apps</button>
+                <button className="btn btn-primary" onClick={() => navigate("/apps")}>
+                    Back to all apps
+                </button>
             </div>
         );
     }
@@ -53,10 +55,10 @@ const AppDetails = () => {
                     <p className="text-sm text-green-500 mb-4">{app.companyName}</p>
 
                     <div className="flex flex-wrap gap-3 md:gap-4 mb-4">
-                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.size} MB</div>
-                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.reviews.toLocaleString()} reviews</div>
-                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.downloads.toLocaleString()} downloads</div>
-                        <div className="px-3 py-2 bg-gray-100 text-gray-800 rounded-lg shadow-sm">{app.ratingAvg} ★</div>
+                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.size} MB</div>
+                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.reviews.toLocaleString()} reviews</div>
+                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.downloads.toLocaleString()} downloads</div>
+                        <div className="px-3 py-2 bg-base-200 text-base-content rounded-lg shadow-sm">{app.ratingAvg} ★</div>
                     </div>
 
                     <div className="mb-6 flex flex-wrap gap-3">

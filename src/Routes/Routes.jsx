@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createHashRouter } from "react-router-dom";
 import App from "../App";
 import Home from "../pages/Home";
 import AllApps from "../pages/AllApps";
@@ -6,7 +6,7 @@ import AppDetails from "../pages/AppDetails";
 import Installation from "../pages/Installation";
 import Error404 from "../pages/Error404";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
     {
         path: "/",
         element: <App />,

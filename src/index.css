@@ -3,12 +3,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-body {
-    padding-top: 64px;
-}
+
 
 .container {
-    max-width: 1480px;
-    margin: 0 auto;
-    padding: 0 1rem;
+    margin: auto;
+    padding: 1rem;
 }

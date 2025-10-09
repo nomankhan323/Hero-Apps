@@ -220,6 +220,8 @@ const appsData = [
             { name: "5 star", count: 380 },
         ],
     },
+
+
 ];
 
 export default appsData;

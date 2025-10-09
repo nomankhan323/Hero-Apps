@@ -32,6 +32,9 @@ src/
 ├─ App.jsx
 ├─ index.jsx
 ├─ main.jsx
+├─ tailwind.config.js
+├─ vite.config.js
+
 
 ##Deployment##
 

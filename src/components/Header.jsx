@@ -37,7 +37,7 @@ const Header = () => {
                 </nav>
 
                 <a
-                    href="https://github.com/yourusername"
+                    href="https://github.com/nomankhan323"
                     target="_blank"
                     rel="noreferrer"
                     className="bg-gradient-to-r from-[#6B4EFF] to-[#9F4BFF] text-white px-4 py-1 rounded font-semibold shadow-lg hover:opacity-95 transition-all text-sm sm:text-base"
